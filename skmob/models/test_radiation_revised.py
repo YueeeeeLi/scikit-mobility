@@ -54,7 +54,7 @@ rd_fun = Radiation()
 od = rd_fun.generate(
     test_net,
     inputFile,
-    tile_id_column="node_idx",
+    origin_id_column="node_idx",
     tot_outflows_column="tot_outflow",
     relevance_column="population",
     list_of_destinations_column="list_of_destinations",
